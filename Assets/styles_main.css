@@ -294,49 +294,39 @@ h3 {
 }
 
 
+
 .about-page .about-content {
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: start;
   column-gap: 40px;
-  row-gap: 24px;
-}
-
-.about-page .about-heading {
-  grid-column: 1;
-  grid-row: 1;
-  align-self: start;
-  padding: 30px 0 0;
-  box-sizing: border-box;
 }
 
 .about-page .about-side {
   width: 100%;
-  justify-self: stretch;
+  min-width: 0;
   transform: none;
 }
 
-.about-page .about-content > .about-side:nth-of-type(2) {
+.about-page .about-left {
   grid-column: 1;
-  grid-row: 2;
-  width: 100%;
+  padding-top: 30px;
+  box-sizing: border-box;
+}
+
+.about-page .about-right {
+  grid-column: 2;
+  padding-top: 30px;
+  box-sizing: border-box;
+}
+
+.about-page .about-heading {
   padding: 0;
   box-sizing: border-box;
 }
 
-.about-page .about-content > .about-side:nth-of-type(3) {
-  grid-column: 2;
-  grid-row: 1;
+.about-page .about-text {
   width: 100%;
-  padding: 30px 0 0;
-  box-sizing: border-box;
-  align-self: start;
-}
-
-.about-page .about-copy {
-  margin: 0 0 24px;
-  font-size: 14px;
-  line-height: 1.5;
 }
 
 .about-page h1,
@@ -620,6 +610,12 @@ h3 {
     justify-self: stretch;
     transform: none;
   }
+
+  .about-page .about-left,
+.about-page .about-right {
+  grid-column: 1;
+  padding-top: 0;
+}
 
   .gallery-page .gallery-layout {
     grid-template-columns: 1fr;
