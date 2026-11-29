@@ -299,8 +299,8 @@ h3 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: start;
-  column-gap: 40px;
-  width: min(900px, 100%);
+  column-gap: 70px;
+  width: min(820px, 100%);
   margin: 0 auto;
 }
 
