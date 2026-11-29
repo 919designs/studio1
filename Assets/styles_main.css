@@ -275,7 +275,7 @@ h3 {
 
 .about-page .one-column-layout {
   width: min(1100px, 90%);
-  margin: 60px auto 0;
+  margin: 90px auto 0;
 }
 
 .about-page .home-column,
@@ -300,6 +300,8 @@ h3 {
   grid-template-columns: 1fr 1fr;
   align-items: start;
   column-gap: 40px;
+  width: min(900px, 100%);
+  margin: 0 auto;
 }
 
 .about-page .about-side {
@@ -327,6 +329,9 @@ h3 {
 
 .about-page .about-text {
   width: 100%;
+}
+.about-page .about-left .about-text {
+  margin-top: 35px;
 }
 
 .about-page h1,
