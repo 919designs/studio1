@@ -605,9 +605,12 @@ h3 {
   }
 
   .about-page .about-content {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
+  width: 100%;
+  margin: 0;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  box-sizing: border-box;
+}
 
   .about-page .about-side {
     width: 100%;
