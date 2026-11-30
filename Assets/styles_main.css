@@ -293,13 +293,13 @@ h3 {
   padding: 0;
 }
 
-  margin: 0 0 0 20px;
+.about-page .about-content {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: start;
   column-gap: clamp(70px, 14vw, 180px);
   width: min(940px, 100%);
-  margin: 0;
+  margin: 0 0 0 20px;
 }
 
 .about-page .about-side {
